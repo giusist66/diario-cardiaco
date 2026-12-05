@@ -1,0 +1,10 @@
+{
+  "name": "Diario Cardiaco",
+  "short_name": "Cuore",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#b91c1c",
+  "lang": "it"
+}
